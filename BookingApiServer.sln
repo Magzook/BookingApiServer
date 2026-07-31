@@ -1,0 +1,21 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookingApiServer", "BookingApiServer\BookingApiServer.csproj", "{53847D81-CCFB-4D28-8F53-5EABC3EB560B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{0CB7A25F-E38F-485C-B892-70E7A96808D4}"
+	ProjectSection(SolutionItems) = preProject
+		compose.yaml = compose.yaml
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{53847D81-CCFB-4D28-8F53-5EABC3EB560B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{53847D81-CCFB-4D28-8F53-5EABC3EB560B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{53847D81-CCFB-4D28-8F53-5EABC3EB560B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{53847D81-CCFB-4D28-8F53-5EABC3EB560B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
